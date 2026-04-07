@@ -1,0 +1,9 @@
+.langdetect_tmp/
+.mplconfig/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep secrets out of version control.
+.env
+.env.*

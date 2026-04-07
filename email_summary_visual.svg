@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080">
+<rect x="0" y="0" width="1400" height="1080" fill="#FFFFFF"/>
+<text x="60" y="70" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#0F172A">Rhode Instagram Comments: Rule-Based vs LLM Classifier</text>
+<text x="60" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#64748B">Key finding: the LLM closes the gap on ambiguous, unstructured comments by surfacing implied intent and negative</text>
+<text x="60" y="130" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#64748B">sentiment that a keyword script often misses or collapses into Positive / Other.</text>
+<rect x="60" y="150" width="280" height="110" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="82" y="205" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0F172A">1,174</text>
+<text x="82" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748B">Comments</text>
+<rect x="385" y="150" width="280" height="110" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="407" y="205" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0F172A">78.9%</text>
+<text x="407" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748B">Primary agreement</text>
+<rect x="710" y="150" width="280" height="110" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="732" y="205" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0F172A">248</text>
+<text x="732" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748B">Disagreements to review</text>
+<rect x="1035" y="150" width="280" height="110" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="1057" y="205" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0F172A">+169 Purchase Intent</text>
+<text x="1057" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748B">Largest delta</text>
+<rect x="60" y="310" width="650" height="360" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="84" y="346" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">Category Distribution Shift</text>
+<rect x="460" y="330" width="14" height="14" fill="#94A3B8"/>
+<text x="480" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">Rule-based</text>
+<rect x="570" y="330" width="14" height="14" fill="#2563EB"/>
+<text x="590" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">LLM</text>
+<text x="84" y="398" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Purchase Intent</text>
+<rect x="269" y="388" width="11" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="404" width="69" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">34</text>
+<text x="667" y="414" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">203</text>
+<text x="719" y="407" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#F97316">+169</text>
+<text x="84" y="442" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Customer Support</text>
+<rect x="269" y="432" width="0" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="448" width="0" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="442" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">0</text>
+<text x="667" y="458" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">2</text>
+<text x="719" y="451" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#F97316">+2</text>
+<text x="84" y="486" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Product Feedback</text>
+<rect x="269" y="476" width="5" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="492" width="17" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="486" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">17</text>
+<text x="667" y="502" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">52</text>
+<text x="719" y="495" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#F97316">+35</text>
+<text x="84" y="530" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Brand Controversy</text>
+<rect x="269" y="520" width="3" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="536" width="2" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="530" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">11</text>
+<text x="667" y="546" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">7</text>
+<text x="719" y="539" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#DC2626">-4</text>
+<text x="84" y="574" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Creator Partnership</text>
+<rect x="269" y="564" width="1" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="580" width="3" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="574" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">5</text>
+<text x="667" y="590" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">11</text>
+<text x="719" y="583" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#F97316">+6</text>
+<text x="84" y="618" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#0F172A">Positive / Other</text>
+<rect x="269" y="608" width="380" height="12" rx="6" fill="#94A3B8"/>
+<rect x="269" y="624" width="308" height="12" rx="6" fill="#2563EB"/>
+<text x="667" y="618" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">1107</text>
+<text x="667" y="634" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">899</text>
+<text x="719" y="627" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#DC2626">-208</text>
+<rect x="740" y="310" width="600" height="360" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="764" y="346" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">Most Common Disagreement Flows</text>
+<text x="764" y="390" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A">Positive / Other -&gt; Purchase Intent: 174</text>
+<text x="764" y="424" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A">Positive / Other -&gt; Product Feedback: 36</text>
+<text x="764" y="458" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A">Positive / Other -&gt; Creator Partnership: 8</text>
+<text x="764" y="492" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A">Brand Controversy -&gt; Positive / Other: 7</text>
+<text x="764" y="526" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A">Purchase Intent -&gt; Positive / Other: 6</text>
+<text x="764" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">Interpretation: the biggest shift is from Positive / Other</text>
+<text x="764" y="584" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">into more actionable categories, especially purchase intent</text>
+<text x="764" y="608" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">and product feedback. This suggests the LLM is better at</text>
+<text x="764" y="632" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">recovering signal from short, messy comments that do not</text>
+<text x="764" y="656" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">contain obvious keywords.</text>
+<rect x="60" y="710" width="1280" height="300" rx="16" fill="#FFF7ED" stroke="#FDBA74"/>
+<text x="84" y="748" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">Illustrative Example: Comment 864</text>
+<text x="84" y="788" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#0F172A">Comment: "You went from short hair to long hair. Hmm who else did that recently ..can we be original for once. Sloppy</text>
+<text x="84" y="812" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#0F172A">plain sloppy ..👀👀👀"</text>
+<text x="84" y="880" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#DC2626">Rule-based: Positive / Other (NO ACTION needed)</text>
+<text x="84" y="915" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#059669">LLM: Brand Controversy (ESCALATE to brand / comms review)</text>
+<text x="84" y="952" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">Why the LLM was better: Comment accusing Hailey of copying someone else and calling her unoriginal and sloppy, which is</text>
+<text x="84" y="974" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#64748B">a personal attack on the founder.</text>
+</svg>
